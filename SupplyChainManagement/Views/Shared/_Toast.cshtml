@@ -1,0 +1,75 @@
+@using Microsoft.AspNetCore.Mvc.ViewFeatures
+@{
+    var success = TempData["Success"] as string;
+    var error = TempData["Error"] as string;
+    var info = TempData["Info"] as string;
+    var modelErrors = ViewData.ModelState.Values
+        .SelectMany(v => v.Errors)
+        .Select(e => e.ErrorMessage)
+        .ToList();
+}
+
+<style>
+    .toast-container {
+        position: fixed;
+        bottom: 1rem;
+        right: 1rem;
+        z-index: 1080;
+    }
+</style>
+
+<div class="toast-container">
+    @* Success Toast *@
+    @if (!string.IsNullOrWhiteSpace(success))
+    {
+        <div class="toast align-items-center text-bg-success border-0 mb-2" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">@success</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    }
+
+    @* Info Toast *@
+    @if (!string.IsNullOrWhiteSpace(info))
+    {
+        <div class="toast align-items-center text-bg-info border-0 mb-2" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">@info</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    }
+
+    @* Error Toast (TempData + Model Errors) *@
+    @if (!string.IsNullOrWhiteSpace(error) || modelErrors.Any())
+    {
+        <div class="toast align-items-center text-bg-danger border-0 mb-2" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">
+                    @if (!string.IsNullOrWhiteSpace(error))
+                    {
+                        @error
+                    }
+                    @if (modelErrors.Any())
+                    {
+                        <ul class="mb-0 mt-1 ps-3">
+                            @foreach (var err in modelErrors)
+                            {
+                                <li>@err</li>
+                            }
+                        </ul>
+                    }
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    }
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toastEls = document.querySelectorAll('.toast');
+        toastEls.forEach(el => new bootstrap.Toast(el, { delay: 4000 }).show());
+    });
+</script>

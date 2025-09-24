@@ -1,0 +1,33 @@
+@model SupplyChainManagement.Models.Product
+@{
+    ViewData["Title"] = "Delete Product";
+}
+
+<h1 class="mb-4 text-danger"><i class="bi bi-exclamation-triangle-fill"></i> Delete Product</h1>
+
+<div class="card border-danger mb-3">
+    <div class="card-header bg-danger text-white">Confirm Deletion</div>
+    <div class="card-body">
+        <p class="fw-semibold">Are you sure you want to delete the following product?</p>
+        <dl class="row mb-0">
+            <dt class="col-sm-3">Name</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+
+            <dt class="col-sm-3">SKU</dt>
+            <dd class="col-sm-9">@Model.SKU</dd>
+
+            <dt class="col-sm-3">Price</dt>
+            <dd class="col-sm-9">@Model.Price.ToString("C")</dd>
+
+            <dt class="col-sm-3">Supplier</dt>
+            <dd class="col-sm-9">@Model.Supplier?.Name ?? "N/A"</dd>
+        </dl>
+    </div>
+    <div class="card-footer d-flex gap-2">
+        <form asp-action="Delete" method="post" class="m-0">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger"><i class="bi bi-trash-fill"></i> Delete</button>
+        </form>
+        <a asp-action="Index" class="btn btn-secondary"><i class="bi bi-arrow-left"></i> Cancel</a>
+    </div>
+</div>

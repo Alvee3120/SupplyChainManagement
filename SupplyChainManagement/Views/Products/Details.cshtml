@@ -1,0 +1,51 @@
+@model SupplyChainManagement.Models.Product
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<h1 class="mb-4">Product Details</h1>
+
+<div class="card mb-3">
+    <div class="card-header bg-primary text-white fw-semibold">
+        @Model.Name
+    </div>
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-4">SKU</dt>
+            <dd class="col-sm-8">@Model.SKU</dd>
+
+            <dt class="col-sm-4">Price</dt>
+            <dd class="col-sm-8">@Model.Price.ToString("C")</dd>
+
+            <dt class="col-sm-4">Stock Quantity</dt>
+            <dd class="col-sm-8">
+                @if (Model.StockQuantity > 0)
+                {
+                    <span class="badge bg-success">@Model.StockQuantity</span>
+                }
+                else
+                {
+                    <span class="badge bg-danger">Out of Stock</span>
+                }
+            </dd>
+
+            <dt class="col-sm-4">Supplier</dt>
+            <dd class="col-sm-8">@Model.Supplier?.CompanyName ?? "N/A"</dd>
+        </dl>
+    </div>
+    <div class="card-footer d-flex gap-2">
+        @if (User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.WarehouseStaff))
+        {
+            <form asp-controller="Products" asp-action="AddToCart" method="post" class="m-0">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <input type="hidden" name="quantity" value="1" />
+                <button type="submit" class="btn btn-primary"><i class="bi bi-cart-plus-fill"></i> Add to Cart</button>
+            </form>
+        }
+        else
+        {
+            <a class="btn btn-warning" asp-action="Edit" asp-route-id="@Model.Id"><i class="bi bi-pencil-fill"></i> Edit</a>
+        }
+        <a class="btn btn-secondary" asp-action="Index"><i class="bi bi-arrow-left"></i> Back to List</a>
+    </div>
+</div>

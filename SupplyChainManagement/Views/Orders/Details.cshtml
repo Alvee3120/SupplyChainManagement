@@ -1,0 +1,195 @@
+@model SupplyChainManagement.Models.Order
+@using SupplyChainManagement.Models
+@using SupplyChainManagement.Models.Enums
+@using OrderStatus = SupplyChainManagement.Models.Enums.OrderStatus
+@{
+    ViewData["Title"] = "Order Details";
+    var total = Model.Items?.Sum(i => i.UnitPrice * i.Quantity) ?? 0m;
+    var shipments = ViewData["Shipments"] as IEnumerable<SupplyChainManagement.Models.Shipment> ?? Enumerable.Empty<SupplyChainManagement.Models.Shipment>();
+}
+
+<style>
+    .order-detail-bg {
+        background: #f5f7fb;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+    }
+
+    .card + .card {
+        margin-top: 1.5rem;
+    }
+
+    .card-header {
+        font-weight: 600;
+        font-size: 1rem;
+    }
+
+    .badge-status {
+        font-size: 0.9rem;
+    }
+
+    .btn-group-actions .btn {
+        margin-right: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+</style>
+
+<div class="order-detail-bg container">
+    <h2>Order #@Model.Id <small class="text-muted fs-6">Created @Model.CreatedAt.ToLocalTime()</small></h2>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger mt-2">@TempData["Error"]</div>
+    }
+
+    <div class="row g-4 mt-3">
+        <!-- Left column: Items -->
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <span>Items</span>
+                    <span class="badge bg-secondary badge-status">@Model.Status</span>
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-striped mb-0 align-middle">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Qty</th>
+                                <th>Unit Price</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model.Items ?? Enumerable.Empty<OrderItem>())
+                            {
+                                <tr>
+                                    <td>@item.Product?.Name</td>
+                                    <td>@item.Quantity</td>
+                                    <td>@item.UnitPrice.ToString("C")</td>
+                                    <td>@(item.UnitPrice* item.Quantity).ToString("C")</td>
+                                </tr>
+                            }
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th colspan="3" class="text-end">Total</th>
+                                <th>@total.ToString("C")</th>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <div class="btn-group-actions mt-3">
+                <a class="btn btn-secondary" asp-action="Index">Back to Orders</a>
+                @if ((Model.Status == OrderStatus.Draft || Model.Status == OrderStatus.PendingApproval)
+                                && User.IsInRole(UserRoles.WarehouseStaff))
+                {
+                    <a class="btn btn-outline-primary" asp-action="EditItems" asp-route-id="@Model.Id">Edit Items</a>
+                }
+            </div>
+        </div>
+
+        <!-- Right column: Actions & Shipments & Supplier -->
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-header">Actions</div>
+                <div class="card-body">
+                    <div class="d-flex flex-wrap">
+                        @* Admin can approve/reject while PendingApproval *@
+                        @if (Model.Status == OrderStatus.PendingApproval && User.IsInRole(UserRoles.Admin))
+                        {
+                            <form asp-action="Approve" method="post" class="me-2 mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-success">Approve</button>
+                            </form>
+                            <form asp-action="Reject" method="post" class="mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-danger">Reject</button>
+                            </form>
+                        }
+                        @* Admin can Send to Supplier when Approved *@
+                        @if (Model.Status == OrderStatus.Approved && User.IsInRole(UserRoles.Admin))
+                        {
+                            <form asp-action="SendToSupplier" method="post" class="mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-warning">Send to Supplier</button>
+                            </form>
+                        }
+                        @* Supplier actions *@
+                        @if ((Model.Status == OrderStatus.SentToSupplier && User.IsInRole(UserRoles.Supplier)) ||
+                                                (Model.Status == OrderStatus.ConfirmedBySupplier && User.IsInRole(UserRoles.Supplier)))
+                        {
+                            <form asp-action="SupplierConfirm" method="post" class="mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-primary">Confirm Order</button>
+                            </form>
+                        }
+                        @* WarehouseStaff process actions *@
+                        @if (Model.Status == OrderStatus.Approved && User.IsInRole(UserRoles.WarehouseStaff))
+                        {
+                            <form asp-action="Process" method="post" class="mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-primary">Processing</button>
+                            </form>
+                        }
+                        @if (Model.Status == OrderStatus.Processing && User.IsInRole(UserRoles.Admin))
+                        {
+                            <form asp-action="Ship" method="post" class="mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-warning">Ship Order</button>
+                            </form>
+                        }
+                        @* Cancel buttons for Supplier/WarehouseStaff *@
+                        @if ((Model.Status != OrderStatus.Cancelled && Model.Status != OrderStatus.Delivered) &&
+                                                (User.IsInRole(UserRoles.Supplier) || User.IsInRole(UserRoles.WarehouseStaff)))
+                        {
+                            <form asp-action="Cancel" method="post" class="mb-2">
+                                <input type="hidden" name="id" value="@Model.Id" />
+                                <button type="submit" class="btn btn-outline-danger" onclick="return confirm('Cancel this order?');">Cancel Order</button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Shipments</div>
+                <div class="card-body">
+                    @if (!shipments.Any())
+                    {
+                        <div class="text-muted">No shipments yet.</div>
+                    }
+                    else
+                    {
+                        <ul class="list-group list-group-flush">
+                            @foreach (var s in shipments)
+                            {
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <span>#@s.Id • @s.Status</span>
+                                    <a class="btn btn-sm btn-outline-info" asp-controller="Shipments" asp-action="Details" asp-route-id="@s.Id">Details</a>
+                                </li>
+                            }
+                        </ul>
+                    }
+                    @if (User.IsInRole(UserRoles.Supplier))
+                    {
+                        var canCreateShipment = !shipments.Any() && (Model.Status == OrderStatus.Approved || Model.Status == OrderStatus.Processing || Model.Status == OrderStatus.ConfirmedBySupplier);
+                        if (canCreateShipment)
+                        {
+                            <a class="btn btn-sm btn-primary mt-2" asp-controller="Shipments" asp-action="Create" asp-route-orderId="@Model.Id">Create Shipment</a>
+                        }
+                    }
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Supplier</div>
+                <div class="card-body">
+                    <div>@Model.Supplier?.CompanyName</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

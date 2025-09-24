@@ -1,0 +1,220 @@
+@model SupplyChainManagement.Models.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #f8f9fa;
+    }
+
+    .sidebar {
+        min-height: 100vh;
+        background: #111827;
+        padding: 1.5rem;
+    }
+
+        .sidebar h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #20c997;
+        }
+
+        .sidebar .nav-link {
+            color: #cbd5e1;
+            margin: 0.5rem 0;
+            border-radius: .5rem;
+        }
+
+            .sidebar .nav-link:hover {
+                background: rgba(32, 201, 151, 0.15);
+                color: #20c997;
+            }
+
+    .content {
+        padding: 2rem;
+    }
+
+    .card-glass {
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(255,255,255,0.15);
+        border-radius: 1rem;
+        backdrop-filter: blur(8px);
+        color: #fff;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    }
+
+    .kpi {
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 1rem;
+        font-weight: bold;
+    }
+
+        .kpi span {
+            display: block;
+            font-size: 2rem;
+            margin-top: .25rem;
+        }
+
+    .table-dark th, .table-dark td {
+        border-color: rgba(255,255,255,0.15) !important;
+    }
+</style>
+
+<div class="d-flex">
+    <!-- Sidebar -->
+    <div class="sidebar d-flex flex-column">
+        <h2>Admin Panel</h2>
+        <nav class="nav flex-column mt-3">
+            <a class="nav-link" asp-controller="Users" asp-action="Index">👥 Users</a>
+            <a class="nav-link" asp-controller="Products" asp-action="Index">📦 Products</a>
+            <a class="nav-link" asp-controller="Orders" asp-action="Index">📝 Orders</a>
+            <a class="nav-link" asp-controller="Inventories" asp-action="Index">🏭 Inventory</a>
+            <a class="nav-link" asp-controller="Shipments" asp-action="Index">🚚 Shipments</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content flex-grow-1">
+        <h1 class="mb-4">Dashboard Overview</h1>
+
+        <!-- KPI Bar -->
+        <div class="row g-3 mb-4">
+            <div class="col-6 col-md-3">
+                <div class="kpi bg-primary text-white shadow-sm">Users <span>@Model.TotalUsers</span></div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="kpi bg-success text-white shadow-sm">Suppliers <span>@Model.TotalSuppliers</span></div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="kpi bg-info text-white shadow-sm">Warehouses <span>@Model.TotalWarehouses</span></div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="kpi bg-warning text-dark shadow-sm">Products <span>@Model.TotalProducts</span></div>
+            </div>
+        </div>
+
+        <!-- Orders + Shipments -->
+        <div class="row g-3 mb-4">
+            <div class="col-lg-8">
+                <div class="card-glass p-3 h-100">
+                    <h5 class="mb-3">📊 Orders Overview</h5>
+                    <div class="row g-2 text-center">
+                        <div class="col-6 col-md-4"><div class="p-3 bg-dark rounded">Today<span>@Model.OrdersToday</span></div></div>
+                        <div class="col-6 col-md-4"><div class="p-3 bg-warning text-dark rounded">Pending<span>@Model.OrdersPending</span></div></div>
+                        <div class="col-6 col-md-4"><div class="p-3 bg-success rounded">Approved<span>@Model.OrdersApproved</span></div></div>
+                        <div class="col-6 col-md-4"><div class="p-3 bg-danger rounded">Sent<span>@Model.OrdersSentToSupplier</span></div></div>
+                        <div class="col-6 col-md-4"><div class="p-3 bg-info rounded">Processing<span>@Model.OrdersProcessing</span></div></div>
+                        <div class="col-6 col-md-4"><div class="p-3 bg-primary rounded">Shipped<span>@Model.OrdersShipped</span></div></div>
+                        <div class="col-6 col-md-4"><div class="p-3 bg-secondary rounded">Delivered<span>@Model.OrdersDelivered</span></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card-glass p-3 h-100">
+                    <h5 class="mb-3">🚚 Shipments</h5>
+                    <div class="d-flex justify-content-between">
+                        <div class="text-info">In Transit <div class="fs-4 fw-bold">@Model.ShipmentsInTransit</div></div>
+                        <div class="text-success">Delivered <div class="fs-4 fw-bold">@Model.ShipmentsDelivered</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Revenue + Inventory Risks -->
+        <div class="row g-3 mb-4">
+            <div class="col-lg-5">
+                <div class="card-glass p-3 h-100">
+                    <h5>💰 Revenue</h5>
+                    <div class="d-flex justify-content-between mt-3">
+                        <span>This Month</span><span class="fw-bold">@Model.RevenueThisMonth.ToString("C")</span>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <span>All Time</span><span class="fw-bold">@Model.RevenueAllTime.ToString("C")</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="card-glass p-3 h-100">
+                    <h5>⚠️ Inventory Risks</h5>
+                    @if (Model.LowStockTop == null || !Model.LowStockTop.Any())
+                    {
+                        <div class="text-muted mt-3">No low stock items.</div>
+                    }
+                    else
+                    {
+                        <table class="table table-dark table-sm mt-2 mb-0">
+                            <thead><tr><th>Product</th><th class="text-end">On Hand</th><th class="text-end">Reorder</th></tr></thead>
+                            <tbody>
+                                @foreach (var i in Model.LowStockTop)
+                                {
+                                    <tr>
+                                        <td>@i.Product?.Name</td>
+                                        <td class="text-end">@i.QuantityOnHand</td>
+                                        <td class="text-end">@i.ReorderLevel</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="row g-3">
+            <div class="col-lg-6">
+                <div class="card-glass p-3 h-100">
+                    <h5>📝 Recent Orders</h5>
+                    @if (Model.RecentOrders == null || !Model.RecentOrders.Any())
+                    {
+                        <div class="text-muted mt-3">No recent orders.</div>
+                    }
+                    else
+                    {
+                        <table class="table table-dark table-sm mt-2 mb-0">
+                            <thead><tr><th>#</th><th>Supplier</th><th>Warehouse</th><th>Status</th></tr></thead>
+                            <tbody>
+                                @foreach (var o in Model.RecentOrders)
+                                {
+                                    <tr>
+                                        <td>@o.Id</td>
+                                        <td>@o.Supplier?.CompanyName</td>
+                                        <td>@o.Warehouse?.Name</td>
+                                        <td><span class="badge bg-info">@o.Status</span></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card-glass p-3 h-100">
+                    <h5>🚚 Recent Shipments</h5>
+                    @if (Model.RecentShipments == null || !Model.RecentShipments.Any())
+                    {
+                        <div class="text-muted mt-3">No recent shipments.</div>
+                    }
+                    else
+                    {
+                        <ul class="list-group list-group-flush">
+                            @foreach (var s in Model.RecentShipments)
+                            {
+                                <li class="list-group-item bg-transparent text-white d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <div class="fw-bold">Shipment #@s.Id <span class="badge bg-primary">@s.Status</span></div>
+                                        <div class="small text-muted">Order #@s.OrderId • @s.CreatedAt.ToLocalTime()</div>
+                                    </div>
+                                    <a class="btn btn-sm btn-outline-light" asp-controller="Shipments" asp-action="Details" asp-route-id="@s.Id">Details</a>
+                                </li>
+                            }
+                        </ul>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

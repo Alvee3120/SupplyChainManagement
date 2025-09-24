@@ -1,0 +1,170 @@
+﻿@model SupplyChainManagement.Models.Inventory
+@{
+    ViewData["Title"] = "Add Inventory Record";
+}
+
+<style>
+    body {
+        background: #111827;
+        color: #f3f4f6;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .page-title {
+        font-weight: 700;
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        color: #38bdf8;
+    }
+
+    .form-card {
+        background: rgba(31, 41, 55, 0.85);
+        backdrop-filter: blur(10px);
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+        transition: transform 0.2s ease;
+    }
+
+        .form-card:hover {
+            transform: translateY(-3px);
+        }
+
+    label {
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+        color: #f9fafb;
+    }
+
+    .form-control, .form-select {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255,255,255,0.2);
+        color: #f9fafb;
+        border-radius: .6rem;
+    }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 3px rgba(56,189,248,0.4);
+        }
+
+    .btn-save {
+        background: linear-gradient(135deg,#3b82f6,#06b6d4);
+        border: none;
+        font-weight: 600;
+        padding: 0.6rem 1.5rem;
+        border-radius: .75rem;
+        transition: 0.2s;
+    }
+
+        .btn-save:hover {
+            background: linear-gradient(135deg,#06b6d4,#3b82f6);
+            transform: scale(1.05);
+        }
+
+    .btn-cancel {
+        background: #374151;
+        color: #f9fafb;
+        border: none;
+        padding: 0.6rem 1.5rem;
+        border-radius: .75rem;
+        transition: 0.2s;
+    }
+
+        .btn-cancel:hover {
+            background: #4b5563;
+            transform: scale(1.05);
+        }
+
+    .action-bar {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 1rem;
+        justify-content: flex-end;
+    }
+</style>
+
+<div class="container py-5">
+    <h1 class="page-title">➕ Add Inventory Record</h1>
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="form-card">
+                <form asp-action="Create">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    @* Warehouse dropdown only for Admin *@
+                    @if (User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.Admin))
+                    {
+                        <div class="mb-3">
+                            <label>Warehouse</label>
+                            <select asp-for="WarehouseId" class="form-select" asp-items="ViewBag.WarehouseId"></select>
+                            <span asp-validation-for="WarehouseId" class="text-danger"></span>
+                        </div>
+                    }
+                    else
+                    {
+                        <input type="hidden" asp-for="WarehouseId" />
+                    }
+
+                    <div class="mb-3">
+                        <label>Product</label>
+                        <select asp-for="ProductId" class="form-select" asp-items="ViewBag.ProductId"></select>
+                        <span asp-validation-for="ProductId" class="text-danger"></span>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label asp-for="Aisle"></label>
+                            <input asp-for="Aisle" class="form-control" />
+                            <span asp-validation-for="Aisle" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="Shelf"></label>
+                            <input asp-for="Shelf" class="form-control" />
+                            <span asp-validation-for="Shelf" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="Bin"></label>
+                            <input asp-for="Bin" class="form-control" />
+                            <span asp-validation-for="Bin" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3 mt-3">
+                        <label asp-for="QuantityOnHand"></label>
+                        <input asp-for="QuantityOnHand" class="form-control" />
+                        <span asp-validation-for="QuantityOnHand" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="DamagedQuantity"></label>
+                        <input asp-for="DamagedQuantity" class="form-control" />
+                        <span asp-validation-for="DamagedQuantity" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="ReorderLevel"></label>
+                        <input asp-for="ReorderLevel" class="form-control" />
+                        <span asp-validation-for="ReorderLevel" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="ExpiryDate"></label>
+                        <input asp-for="ExpiryDate" class="form-control" type="date" />
+                        <span asp-validation-for="ExpiryDate" class="text-danger"></span>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-bar">
+                        <button type="submit" class="btn-save">💾 Save</button>
+                        <a asp-action="Index" class="btn-cancel">⬅ Back</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

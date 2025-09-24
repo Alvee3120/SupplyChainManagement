@@ -1,0 +1,62 @@
+@model IEnumerable<SupplyChainManagement.Models.Shipment>
+@using SupplyChainManagement.Models
+@using SupplyChainManagement.Models.Enums
+
+@{
+    ViewData["Title"] = "Shipments";
+}
+
+<h1>Shipments</h1>
+
+<p>
+    @if (User.IsInRole(UserRoles.Supplier))
+    {
+        <a class="btn btn-primary" asp-action="Create">Create Shipment</a>
+    }
+</p>
+
+<table class="table table-striped table-hover align-middle">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Order</th>
+            <th>Status</th>
+            <th>Courier</th>
+            <th>Tracking</th>
+            <th>Shipped</th>
+            <th>Delivered</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model)
+        {
+            string badgeClass = s.Status switch
+            {
+                ShipmentStatus.Pending => "bg-warning text-dark",
+                ShipmentStatus.InTransit => "bg-primary",
+                ShipmentStatus.Delayed => "bg-danger",
+                ShipmentStatus.Delivered => "bg-success",
+                _ => "bg-secondary"
+            };
+
+            <tr>
+                <td>@s.Id</td>
+                <td>@s.OrderId</td>
+                <td><span class="badge @badgeClass">@s.Status</span></td>
+                <td>@s.Courier</td>
+                <td>@s.TrackingNumber</td>
+                <td>@(s.ShippedAt?.ToLocalTime().ToString("g") ?? "-")</td>
+                <td>@(s.DeliveredAt?.ToLocalTime().ToString("g") ?? "-")</td>
+                <td class="d-flex gap-1">
+                    <a class="btn btn-sm btn-outline-info" asp-action="Details" asp-route-id="@s.Id">Details</a>
+                    @if (User.IsInRole(UserRoles.Supplier))
+                    {
+                        <a class="btn btn-sm btn-outline-secondary" asp-action="Edit" asp-route-id="@s.Id">Edit</a>
+                        <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@s.Id">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

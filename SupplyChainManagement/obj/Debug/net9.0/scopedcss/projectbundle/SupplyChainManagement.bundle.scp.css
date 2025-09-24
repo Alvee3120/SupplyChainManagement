@@ -1,0 +1,59 @@
+/* _content/SupplyChainManagement/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-y39ra2cn1s] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-y39ra2cn1s] {
+  color: #0077cc;
+}
+
+.btn-primary[b-y39ra2cn1s] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-y39ra2cn1s], .nav-pills .show > .nav-link[b-y39ra2cn1s] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-y39ra2cn1s] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-y39ra2cn1s] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-y39ra2cn1s] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-y39ra2cn1s] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-y39ra2cn1s] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+
+/* Using sticky-top; no global body padding needed */
+
+/* Ensure sticky behavior explicitly */
+.navbar.sticky-top[b-y39ra2cn1s] {
+  position: -webkit-sticky; /* Safari */
+  position: sticky;
+  top: 0;
+  z-index: 1030; /* above content */
+}

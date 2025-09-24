@@ -1,0 +1,127 @@
+@model SupplyChainManagement.Models.Product
+
+@{
+    ViewData["Title"] = "Create Product";
+}
+
+<div class="container py-4">
+    <div class="row mb-4">
+        <div class="col">
+            <h1 class="display-6"><i class="fas fa-box-open me-2"></i>Create New Product</h1>
+            <p class="text-muted">Fill out the form below to add a new product to your catalog.</p>
+            <hr />
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- Form Section -->
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <form asp-action="CreateProduct" method="post" novalidate>
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <input asp-for="SupplierId" type="hidden" value="0" />
+
+                        <!-- Product Name -->
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label">Product Name</label>
+                            <input asp-for="Name" class="form-control form-control-lg" placeholder="Enter product name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="mb-3">
+                            <label asp-for="Description" class="form-label">Description</label>
+                            <textarea asp-for="Description" class="form-control" rows="4" placeholder="Enter product description"></textarea>
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                        </div>
+
+                        <div class="row g-3">
+                            <!-- Price -->
+                            <div class="col-md-4">
+                                <label asp-for="Price" class="form-label">Price</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">$</span>
+                                    <input asp-for="Price" class="form-control" type="number" min="0" step="0.01" placeholder="0.00" />
+                                </div>
+                                <span asp-validation-for="Price" class="text-danger"></span>
+                            </div>
+
+                            <!-- Stock -->
+                            <div class="col-md-4">
+                                <label asp-for="StockQuantity" class="form-label">Stock Quantity</label>
+                                <input asp-for="StockQuantity" class="form-control" type="number" min="0" placeholder="0" />
+                                <span asp-validation-for="StockQuantity" class="text-danger"></span>
+                            </div>
+
+                            <!-- Active -->
+                            <div class="col-md-4 d-flex align-items-center">
+                                <div class="form-check mt-3">
+                                    <input asp-for="IsActive" class="form-check-input" checked />
+                                    <label asp-for="IsActive" class="form-check-label">Product is active</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mt-3">
+                            <!-- SKU -->
+                            <div class="col-md-6">
+                                <label asp-for="SKU" class="form-label">SKU (Optional)</label>
+                                <input asp-for="SKU" class="form-control" placeholder="Product SKU" />
+                                <span asp-validation-for="SKU" class="text-danger"></span>
+                            </div>
+
+                            <!-- Unit of Measure -->
+                            <div class="col-md-6">
+                                <label asp-for="UnitOfMeasure" class="form-label">Unit of Measure</label>
+                                <select asp-for="UnitOfMeasure" class="form-select">
+                                    <option value="pcs">Pieces</option>
+                                    <option value="kg">Kilograms</option>
+                                    <option value="lbs">Pounds</option>
+                                    <option value="box">Box</option>
+                                    <option value="pack">Pack</option>
+                                    <option value="bottle">Bottle</option>
+                                    <option value="meter">Meter</option>
+                                    <option value="liter">Liter</option>
+                                </select>
+                                <span asp-validation-for="UnitOfMeasure" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="mt-4 d-flex gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-save me-2"></i>Create Product
+                            </button>
+                            <a asp-action="ProductCatalog" class="btn btn-outline-secondary btn-lg">
+                                <i class="fas fa-times me-2"></i>Cancel
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guidelines Sidebar -->
+        <div class="col-lg-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-primary text-white">
+                    <h6 class="mb-0"><i class="fas fa-info-circle me-2"></i>Product Guidelines</h6>
+                </div>
+                <div class="card-body">
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><i class="fas fa-check text-success me-1"></i>Use clear, descriptive names</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-1"></i>Include detailed descriptions</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-1"></i>Set competitive pricing</li>
+                        <li><i class="fas fa-check text-success me-1"></i>Mark as active when ready to sell</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

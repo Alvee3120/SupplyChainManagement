@@ -1,0 +1,154 @@
+@model IEnumerable<SupplyChainManagement.Models.Order>
+@using SupplyChainManagement.Models
+@using SupplyChainManagement.Models.Enums
+
+@{
+    ViewData["Title"] = "Orders";
+
+    // Define statuses and colors for cards & badges
+    var statuses = new[]
+    {
+        new { Name = "Draft", Key="draft", Color="light", Count=ViewBag.CountDraft },
+        new { Name = "Pending", Key="pending", Color="warning", Count=ViewBag.CountPending },
+        new { Name = "Approved", Key="approved", Color="info", Count=ViewBag.CountApproved },
+        new { Name = "Processing", Key="processing", Color="secondary", Count=ViewBag.CountProcessing },
+        new { Name = "Shipped", Key="shipped", Color="success", Count=ViewBag.CountShipped },
+        new { Name = "Delivered", Key="delivered", Color="success", Count=ViewBag.CountDelivered },
+    };
+
+    Func<OrderStatus, string> badgeClass = status => status switch
+    {
+        OrderStatus.Draft => "bg-light text-dark",
+        OrderStatus.PendingApproval => "bg-warning",
+        OrderStatus.Approved => "bg-info",
+        OrderStatus.SentToSupplier => "bg-primary",
+        OrderStatus.ConfirmedBySupplier => "bg-primary",
+        OrderStatus.Processing => "bg-secondary",
+        OrderStatus.Shipped => "bg-success",
+        OrderStatus.Delivered => "bg-success",
+        OrderStatus.Rejected => "bg-danger",
+        OrderStatus.Cancelled => "bg-danger",
+        _ => "bg-secondary"
+    };
+
+    Func<OrderStatus, string> rowClass = status => status switch
+    {
+        OrderStatus.Draft => "table-light",
+        OrderStatus.PendingApproval => "table-warning",
+        OrderStatus.Approved => "table-info",
+        OrderStatus.SentToSupplier => "table-primary",
+        OrderStatus.ConfirmedBySupplier => "table-primary",
+        OrderStatus.Processing => "table-secondary",
+        OrderStatus.Shipped => "table-success",
+        OrderStatus.Delivered => "table-success",
+        OrderStatus.Rejected => "table-danger",
+        OrderStatus.Cancelled => "table-danger",
+        _ => ""
+    };
+}
+
+<h1 class="mb-4">Orders</h1>
+
+<!-- Status Cards -->
+<div class="row g-3 mb-4">
+    @foreach (var s in statuses)
+    {
+        <div class="col-6 col-md-2">
+            <div class="card text-bg-@s.Color border-0 shadow-sm">
+                <div class="card-body py-2 text-center">
+                    <div class="small">@s.Name</div>
+                    <div class="fs-5 fw-bold">@s.Count</div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<!-- Filter & Search -->
+<div class="d-flex gap-2 flex-wrap align-items-center mb-3">
+    @foreach (var s in statuses)
+    {
+        <a class="btn btn-sm btn-outline-secondary @(ViewBag.StatusFilter==s.Key ? "active" : null)"
+           asp-action="Index" asp-route-status="@s.Key">@s.Name</a>
+    }
+    <a class="btn btn-sm btn-outline-secondary @(ViewBag.StatusFilter == "due" ? "active" : null)" asp-action="Index" asp-route-status="due">Outbound Due</a>
+
+    <form class="ms-auto d-flex" method="get" role="search">
+        <input type="hidden" name="status" value="@ViewBag.StatusFilter" />
+        <input class="form-control form-control-sm" type="search" name="q" value="@ViewBag.Query" placeholder="Search id/supplier/warehouse" />
+        <button class="btn btn-sm btn-primary ms-2" type="submit">Search</button>
+    </form>
+</div>
+
+<!-- Supplier Tabs -->
+@if (User.IsInRole(UserRoles.Supplier))
+{
+    var currentView = (string?)ViewBag.SupplierView ?? "received";
+    <ul class="nav nav-tabs mb-3">
+        <li class="nav-item">
+            <a class="nav-link @(currentView == "received" ? "active" : null)" asp-action="Index" asp-route-view="received">Received</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link @(currentView == "confirmed" ? "active" : null)" asp-action="Index" asp-route-view="confirmed">Confirmed</a>
+        </li>
+    </ul>
+}
+
+<!-- Messages -->
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<!-- Create Button -->
+@if (User.IsInRole(UserRoles.WarehouseStaff))
+{
+    <p><a class="btn btn-primary mb-3" asp-action="Create"><i class="bi bi-plus-lg"></i> Create Order</a></p>
+}
+
+<!-- Orders Table -->
+<div class="table-responsive">
+    <table class="table table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>#</th>
+                <th>Warehouse</th>
+                <th>Supplier</th>
+                <th>Status</th>
+                <th>Items</th>
+                <th>Total</th>
+                <th>Created At</th>
+                <th class="text-end">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var o in Model)
+            {
+                var total = o.Items?.Sum(i => i.UnitPrice * i.Quantity) ?? 0m;
+                <tr class="@rowClass(o.Status)">
+                    <td>@o.Id</td>
+                    <td>@o.Warehouse?.Name</td>
+                    <td>@o.Supplier?.Name</td>
+                    <td><span class="badge @badgeClass(o.Status)">@o.Status</span></td>
+                    <td>@(o.Items?.Count ?? 0)</td>
+                    <td>@total.ToString("C")</td>
+                    <td>@o.CreatedAt.ToLocalTime()</td>
+                    <td class="text-end">
+                        <a class="btn btn-sm btn-outline-info" asp-action="Details" asp-route-id="@o.Id"><i class="bi bi-eye"></i></a>
+                        @if (User.IsInRole(UserRoles.Admin))
+                        {
+                            <form asp-action="Delete" asp-route-id="@o.Id" method="post" class="d-inline" onsubmit="return confirm('Delete this order?');">
+                                @Html.AntiForgeryToken()
+                                <button type="submit" class="btn btn-sm btn-outline-danger ms-1"><i class="bi bi-trash"></i></button>
+                            </form>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,126 @@
+@model SupplyChainManagement.Models.InventoryTransaction
+@{
+    ViewData["Title"] = "Transaction Details";
+}
+
+<style>
+    body {
+        background: #f0f2f5;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .transaction-card {
+        max-width: 800px;
+        margin: 2rem auto;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        background: #ffffff;
+    }
+
+    .transaction-card-header {
+        background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+        color: white;
+        padding: 1rem 1.5rem;
+        font-size: 1.25rem;
+        font-weight: 600;
+    }
+
+    .transaction-card-body {
+        padding: 1.5rem;
+    }
+
+        .transaction-card-body dt {
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .transaction-card-body dd {
+            margin-bottom: 0.75rem;
+            color: #334155;
+        }
+
+    .badge-type {
+        padding: 0.3rem 0.6rem;
+        border-radius: 0.5rem;
+        font-size: 0.85rem;
+        font-weight: 500;
+        display: inline-block;
+    }
+
+    .badge-Inbound {
+        background: #d1fae5;
+        color: #065f46;
+    }
+
+    .badge-Outbound {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+    .badge-Adjustment {
+        background: #fef9c3;
+        color: #78350f;
+    }
+
+    .btn-back {
+        display: inline-block;
+        margin-top: 1.5rem;
+        background: #0ea5e9;
+        color: white;
+        border: none;
+        padding: 0.6rem 1.2rem;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+        .btn-back:hover {
+            background: #38bdf8;
+            text-decoration: none;
+            color: white;
+        }
+</style>
+
+<div class="transaction-card">
+    <div class="transaction-card-header">
+        Transaction #@Model.Id
+    </div>
+    <div class="transaction-card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-4">Created</dt>
+            <dd class="col-sm-8">@Model.CreatedAt.ToLocalTime()</dd>
+
+            <dt class="col-sm-4">Type</dt>
+            <dd class="col-sm-8">
+                <span class="badge-type badge-@Model.Type">@Model.Type</span>
+            </dd>
+
+            <dt class="col-sm-4">Warehouse</dt>
+            <dd class="col-sm-8">@Model.WarehouseId</dd>
+
+            <dt class="col-sm-4">Product</dt>
+            <dd class="col-sm-8">@Model.Product?.Name (@Model.ProductId)</dd>
+
+            <dt class="col-sm-4">Unit Price</dt>
+            <dd class="col-sm-8">@Model.Product?.Price.ToString("C")</dd>
+
+            <dt class="col-sm-4">Quantity</dt>
+            <dd class="col-sm-8">@Model.Quantity</dd>
+
+            <dt class="col-sm-4">Total Value</dt>
+            <dd class="col-sm-8">@(((Model.Product?.Price ?? 0m) * Model.Quantity).ToString("C"))</dd>
+
+            <dt class="col-sm-4">Reference</dt>
+            <dd class="col-sm-8">@Model.ReferenceType #@Model.ReferenceId</dd>
+
+            <dt class="col-sm-4">Performed By</dt>
+            <dd class="col-sm-8">@Model.PerformedByUser?.UserName</dd>
+
+            <dt class="col-sm-4">Notes</dt>
+            <dd class="col-sm-8">@Model.Notes ?? "-" </dd>
+        </dl>
+    </div>
+</div>
+
+<a class="btn-back" asp-action="Index">Back to Transactions</a>

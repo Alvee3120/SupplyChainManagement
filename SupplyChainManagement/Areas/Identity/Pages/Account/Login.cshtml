@@ -1,0 +1,179 @@
+@page
+@model SupplyChainManagement.Areas.Identity.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Segoe UI', sans-serif;
+        color: #f1f5f9;
+    }
+
+    .login-card {
+        background: rgba(31,41,55,0.85);
+        backdrop-filter: blur(10px);
+        border-radius: 1rem;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        width: 100%;
+        max-width: 420px;
+        padding: 2rem;
+        transition: transform 0.2s ease;
+    }
+
+        .login-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .login-card h2 {
+            color: #38bdf8;
+            text-align: center;
+            margin-bottom: .25rem;
+        }
+
+        .login-card .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 1.5rem;
+        }
+
+    .form-floating {
+        margin-bottom: 1rem;
+        position: relative;
+    }
+
+        .form-floating input {
+            border-radius: .75rem;
+            background: rgba(255,255,255,0.05);
+            color: #f1f5f9;
+            border: 1px solid #64748b;
+            padding: 1rem 1rem 0.5rem 1rem;
+        }
+
+            .form-floating input:focus {
+                background: rgba(255,255,255,0.1);
+                border-color: #38bdf8;
+                color: #fff;
+                box-shadow: 0 0 0 0.2rem rgba(56,189,248,0.25);
+            }
+
+        .form-floating label {
+            position: absolute;
+            top: 0.5rem;
+            left: 1rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+            transition: 0.2s;
+        }
+
+        .form-floating input:focus + label,
+        .form-floating input:not(:placeholder-shown) + label {
+            top: -0.6rem;
+            font-size: 0.75rem;
+            color: #38bdf8;
+        }
+
+    .btn-login {
+        width: 100%;
+        background: linear-gradient(135deg,#38bdf8,#0ea5e9);
+        border: none;
+        border-radius: .75rem;
+        font-weight: 600;
+        padding: 0.75rem;
+        transition: 0.2s;
+    }
+
+        .btn-login:hover {
+            transform: scale(1.03);
+        }
+
+    .links {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+        .links a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+            .links a:hover {
+                color: #38bdf8;
+            }
+
+    .input-icon {
+        position: absolute;
+        left: 0.75rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #94a3b8;
+    }
+
+    .input-with-icon {
+        padding-left: 2.25rem;
+    }
+</style>
+
+<div class="login-card">
+    <h2>Welcome Back</h2>
+    <div class="subtitle">Sign in to your account</div>
+
+    <form method="post">
+        <input type="hidden" asp-for="ReturnUrl" />
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+        <div class="form-floating position-relative">
+            <input asp-for="Input.Email" class="form-control input-with-icon" placeholder="Email" autocomplete="username" />
+            <label asp-for="Input.Email">Email</label>
+            <i class="fa-solid fa-envelope input-icon"></i>
+            <span asp-validation-for="Input.Email" class="text-danger"></span>
+        </div>
+
+        <div class="form-floating position-relative">
+            <input asp-for="Input.Password" class="form-control input-with-icon" placeholder="Password" autocomplete="current-password" id="passwordInput" />
+            <label asp-for="Input.Password">Password</label>
+            <i class="fa-solid fa-lock input-icon"></i>
+            <span asp-validation-for="Input.Password" class="text-danger"></span>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mb-3 links">
+            <div>
+                <input class="form-check-input" asp-for="Input.RememberMe" id="rememberMe" />
+                <label class="form-check-label" for="rememberMe">Remember me</label>
+            </div>
+            <a asp-page="/Account/ForgotPassword">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-login">Sign in</button>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        const pwdToggle = document.createElement('button');
+        pwdToggle.type = 'button';
+        pwdToggle.style.position = 'absolute';
+        pwdToggle.style.right = '0.75rem';
+        pwdToggle.style.top = '50%';
+        pwdToggle.style.transform = 'translateY(-50%)';
+        pwdToggle.style.border = 'none';
+        pwdToggle.style.background = 'transparent';
+        pwdToggle.innerHTML = '<i class="fa-regular fa-eye"></i>';
+        document.getElementById('passwordInput')?.parentElement.appendChild(pwdToggle);
+
+        pwdToggle.addEventListener('click', () => {
+            const input = document.getElementById('passwordInput');
+            const isPwd = input.getAttribute('type') === 'password';
+            input.setAttribute('type', isPwd ? 'text' : 'password');
+            pwdToggle.innerHTML = isPwd ? '<i class="fa-regular fa-eye-slash"></i>' : '<i class="fa-regular fa-eye"></i>';
+        });
+    </script>
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SCM</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/SupplyChainManagement.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm mb-4">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" asp-area="" asp-controller="Home" asp-action="Index">SCM</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-area="" asp-controller="Home" asp-action="Index">Dashboard</a>
+                        </li>
+
+                        @* Admin & WarehouseStaff *@
+                        @if (User?.Identity?.IsAuthenticated ?? false)
+                        {
+                            if (User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.Admin) ||
+                            User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.WarehouseStaff))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Products" asp-action="Index">Products</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Inventories" asp-action="Index">Inventory</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Orders" asp-action="Index">Orders</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Shipments" asp-action="Index">Shipments</a>
+                                </li>
+                            }
+
+                            if (User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.Supplier))
+                            {
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle text-white" href="#" id="supplierDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        Supplier Portal
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="supplierDropdown">
+                                        <li><a class="dropdown-item" asp-controller="Supplier" asp-action="OrdersReceived">Orders Received</a></li>
+                                        <li><a class="dropdown-item" asp-controller="Supplier" asp-action="ConfirmOrders">Confirm Orders</a></li>
+                                        <li><hr class="dropdown-divider"></li>
+                                        <li><a class="dropdown-item" asp-controller="Supplier" asp-action="ProductCatalog">My Products</a></li>
+                                        <li><a class="dropdown-item" asp-controller="Supplier" asp-action="CreateProduct">Add Product</a></li>
+                                        <li><hr class="dropdown-divider"></li>
+                                        <li><a class="dropdown-item" asp-controller="Supplier" asp-action="ShipmentUpdates">Shipment Updates</a></li>
+                                        <li><a class="dropdown-item" asp-controller="Supplier" asp-action="InvoicesPayments">Invoices & Payments</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Orders" asp-action="Index">Orders</a>
+                                </li>
+                            }
+
+                            @* Admin only *@
+                            if (User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.Admin))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Suppliers" asp-action="Index">Suppliers</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" asp-controller="Users" asp-action="Index">Users</a>
+                                </li>
+                            }
+                        }
+                    </ul>
+                    <partial name="_LoginPartial" />
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        @RenderBody()
+    </main>
+
+    <footer class="footer bg-primary text-white text-center py-3 mt-4">
+        &copy; 2025 - SupplyChainManagement by Alvee, Mahia, Hridoy | <a class="text-white" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <partial name="_Toast" />
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

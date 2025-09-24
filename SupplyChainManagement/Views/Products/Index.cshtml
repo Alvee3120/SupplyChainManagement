@@ -1,0 +1,54 @@
+@model IEnumerable<SupplyChainManagement.Models.Product>
+@using SupplyChainManagement.Models.Enums
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h1 class="mb-4">Products</h1>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    @if (User.IsInRole(UserRoles.Admin) || User.IsInRole(UserRoles.Supplier))
+    {
+        <a class="btn btn-primary" asp-action="Create"><i class="bi bi-plus-lg"></i> Create New</a>
+    }
+    <form method="get" class="d-flex" role="search">
+        <input class="form-control form-control-sm" type="search" name="q" placeholder="Search products..." />
+        <button class="btn btn-sm btn-primary ms-2" type="submit"><i class="bi bi-search"></i></button>
+    </form>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-3">
+    @foreach (var product in Model)
+    {
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">@product.Name</h5>
+                    <p class="card-text mb-1"><strong>SKU:</strong> @product.SKU</p>
+                    <p class="card-text mb-1"><strong>Price:</strong> @product.Price.ToString("C")</p>
+                    <p class="card-text mb-1"><strong>Stock:</strong> @product.StockQuantity</p>
+                    <p class="card-text mb-2"><strong>Supplier:</strong> @product.Supplier?.CompanyName</p>
+
+                    <div class="d-flex flex-wrap gap-2">
+                        @if (User.IsInRole(UserRoles.WarehouseStaff))
+                        {
+                            <a class="btn btn-sm btn-outline-info" asp-action="Details" asp-route-id="@product.Id"><i class="bi bi-eye"></i> Details</a>
+                            <form asp-action="AddToCart" method="post" class="d-inline">
+                                <input type="hidden" name="id" value="@product.Id" />
+                                <input type="hidden" name="quantity" value="1" />
+                                <button type="submit" class="btn btn-sm btn-primary"><i class="bi bi-cart-plus"></i> Add to Cart</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <a class="btn btn-sm btn-outline-secondary" asp-action="Edit" asp-route-id="@product.Id"><i class="bi bi-pencil-square"></i> Edit</a>
+                            <a class="btn btn-sm btn-outline-info" asp-action="Details" asp-route-id="@product.Id"><i class="bi bi-eye"></i> Details</a>
+                            <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@product.Id"><i class="bi bi-trash"></i> Delete</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

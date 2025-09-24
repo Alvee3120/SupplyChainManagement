@@ -1,0 +1,150 @@
+@model IEnumerable<SupplyChainManagement.Models.Inventory>
+@{
+    ViewData["Title"] = "Inventories";
+}
+
+<style>
+    body {
+        background: #0f172a;
+        color: #f1f5f9;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .inventory-card {
+        background: rgba(31,41,55,0.9);
+        backdrop-filter: blur(8px);
+        border-radius: 1rem;
+        padding: 2rem;
+        margin: 2rem auto;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+        max-width: 1200px;
+    }
+
+        .inventory-card h1 {
+            color: #38bdf8;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+    .btn-add {
+        background: linear-gradient(135deg,#38bdf8,#0ea5e9);
+        color: #fff;
+        font-weight: 600;
+        border: none;
+        border-radius: .75rem;
+        padding: .6rem 1.5rem;
+        transition: 0.2s;
+        margin-bottom: 1rem;
+    }
+
+        .btn-add:hover {
+            transform: scale(1.05);
+        }
+
+    table {
+        background: rgba(31,41,55,0.7);
+        color: #f1f5f9;
+    }
+
+    thead {
+        background: rgba(56,189,248,0.3);
+    }
+
+    th, td {
+        vertical-align: middle !important;
+        text-align: center;
+    }
+
+    .badge {
+        font-weight: 600;
+        font-size: 0.85rem;
+    }
+
+    .btn-outline-info, .btn-outline-danger, .btn-outline-secondary {
+        border-radius: .5rem;
+        font-size: .85rem;
+    }
+
+    tr.table-warning {
+        background: rgba(252,211,77,0.3) !important;
+        color: #000;
+    }
+
+    tr.table-danger {
+        background: rgba(248,113,113,0.3) !important;
+    }
+
+    tr:hover {
+        background: rgba(56,189,248,0.2);
+        transform: scale(1.01);
+        transition: 0.2s;
+    }
+</style>
+
+<div class="inventory-card">
+    <h1>Inventory</h1>
+    <p class="text-center">
+        <a class="btn btn-add" asp-action="Create">Add Inventory Record</a>
+    </p>
+    <div class="table-responsive">
+        <table class="table table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>@(User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.Admin) ? "Warehouse" : "Supplier")</th>
+                    <th>On Hand</th>
+                    <th>Damaged</th>
+                    <th>Available</th>
+                    <th>Reorder Level</th>
+                    <th>Expiry</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    var below = item.AvailableQuantity <= item.ReorderLevel;
+                    var expired = item.IsExpired;
+                    <tr class="@(expired ? "table-danger" : (below ? "table-warning" : ""))">
+                        <td>@item.Product?.Name</td>
+                        <td>
+                            @if (User.IsInRole(SupplyChainManagement.Models.Enums.UserRoles.Admin))
+                            {
+                                @item.Warehouse?.Name
+                            }
+                            else
+                            {
+                                @item.Product?.Supplier?.CompanyName
+                            }
+                        </td>
+                        <td>@item.QuantityOnHand</td>
+                        <td>@item.DamagedQuantity</td>
+                        <td>@item.AvailableQuantity</td>
+                        <td>@item.ReorderLevel</td>
+                        <td>@(item.ExpiryDate?.ToString("yyyy-MM-dd") ?? "-")</td>
+                        <td>
+                            @if (expired)
+                            {
+                                <span class="badge bg-danger">Expired</span>
+                            }
+                            else if (below)
+                            {
+                                <span class="badge bg-warning text-dark">Reorder</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-success">OK</span>
+                            }
+                        </td>
+                        <td>
+                            <a class="btn btn-sm btn-outline-secondary" asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+                            <a class="btn btn-sm btn-outline-info" asp-action="Details" asp-route-id="@item.Id">Details</a>
+                            <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

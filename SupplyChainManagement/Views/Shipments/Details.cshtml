@@ -1,0 +1,127 @@
+@model SupplyChainManagement.Models.Shipment
+@using SupplyChainManagement.Models.Enums
+
+@{
+    ViewData["Title"] = "Shipment Details";
+}
+
+<h1>Shipment #@Model.Id</h1>
+<p class="text-muted">Order #@Model.OrderId</p>
+
+<div class="row g-3">
+    <!-- Left column: Shipment info & products -->
+    <div class="col-lg-8">
+        <!-- Shipment Info Card -->
+        <div class="card mb-3">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>Shipment Details</span>
+                <span class="badge bg-secondary">@Model.Status</span>
+            </div>
+            <div class="card-body">
+                <dl class="row mb-0">
+                    <dt class="col-sm-4">Courier</dt>
+                    <dd class="col-sm-8">@Model.Courier</dd>
+
+                    <dt class="col-sm-4">Tracking Number</dt>
+                    <dd class="col-sm-8">@Model.TrackingNumber</dd>
+
+                    <dt class="col-sm-4">Created</dt>
+                    <dd class="col-sm-8">@Model.CreatedAt.ToLocalTime()</dd>
+
+                    <dt class="col-sm-4">Shipped</dt>
+                    <dd class="col-sm-8">@(Model.ShippedAt?.ToLocalTime().ToString() ?? "-")</dd>
+
+                    <dt class="col-sm-4">Delivered</dt>
+                    <dd class="col-sm-8">@(Model.DeliveredAt?.ToLocalTime().ToString() ?? "-")</dd>
+                </dl>
+            </div>
+        </div>
+
+        <!-- Products Card -->
+        <div class="card">
+            <div class="card-header">Products in this shipment</div>
+            <div class="card-body p-0">
+                @if (Model?.Order?.Items == null || !Model.Order.Items.Any())
+                {
+                    <div class="p-3 text-muted">No products found for this order.</div>
+                }
+                else
+                {
+                    <table class="table mb-0 align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Product</th>
+                                <th>SKU</th>
+                                <th class="text-end">Quantity</th>
+                                <th class="text-end">Unit Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var it in Model.Order.Items)
+                            {
+                                <tr>
+                                    <td>@it.Product?.Name</td>
+                                    <td>@it.Product?.SKU</td>
+                                    <td class="text-end">@it.Quantity</td>
+                                    <td class="text-end">@it.UnitPrice.ToString("C")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Right column: Actions -->
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-header">Actions</div>
+            <div class="card-body d-flex flex-column gap-2">
+                <a class="btn btn-secondary" asp-action="Index">Back</a>
+
+                @* Supplier actions *@
+                @if (User.IsInRole(UserRoles.Supplier))
+                {
+                    <a class="btn btn-outline-primary" asp-action="Edit" asp-route-id="@Model.Id">Edit</a>
+                }
+
+                @* Warehouse Staff actions *@
+                @if ((Model.Status == ShipmentStatus.InTransit || Model.Status == ShipmentStatus.Delayed)
+                                && User.IsInRole(UserRoles.WarehouseStaff))
+                {
+                    <form asp-action="MarkDelivered" method="post" class="d-inline">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <button type="submit" class="btn btn-success">Mark Delivered</button>
+                    </form>
+                }
+
+                @* Supplier delayed/cancel actions *@
+                @if ((Model.Status == ShipmentStatus.InTransit || Model.Status == ShipmentStatus.Pending)
+                                && User.IsInRole(UserRoles.Supplier))
+                {
+                    <form asp-action="MarkDelayed" method="post" class="d-inline">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <button type="submit" class="btn btn-warning">Mark Delayed</button>
+                    </form>
+                }
+
+                @if (Model.Status == ShipmentStatus.Pending && User.IsInRole(UserRoles.Supplier))
+                {
+                    <form asp-action="Cancel" method="post" class="d-inline">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <button type="submit" class="btn btn-danger">Cancel</button>
+                    </form>
+                }
+
+                @* Notes *@
+                @if (User.IsInRole(UserRoles.Supplier))
+                {
+                    <div class="mt-3 small text-muted">
+                        Note: Only Warehouse Staff can mark a shipment as <strong>Delivered</strong>.
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

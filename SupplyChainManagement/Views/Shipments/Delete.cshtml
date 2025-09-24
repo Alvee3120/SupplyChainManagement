@@ -1,0 +1,33 @@
+@model SupplyChainManagement.Models.Shipment
+@{
+    ViewData["Title"] = "Delete Shipment";
+}
+
+<h1>Delete Shipment</h1>
+<hr />
+<h5 class="text-danger mb-3">Are you sure you want to delete this shipment?</h5>
+
+<dl class="row mb-4">
+    <dt class="col-sm-3">Shipment #</dt>
+    <dd class="col-sm-9">@Model.Id</dd>
+
+    <dt class="col-sm-3">Order</dt>
+    <dd class="col-sm-9">@Model.OrderId</dd>
+
+    <dt class="col-sm-3">Status</dt>
+    <dd class="col-sm-9">@Model.Status</dd>
+
+    <dt class="col-sm-3">Courier</dt>
+    <dd class="col-sm-9">@Model.Courier</dd>
+
+    <dt class="col-sm-3">Tracking Number</dt>
+    <dd class="col-sm-9">@Model.TrackingNumber</dd>
+</dl>
+
+<div class="d-flex gap-2">
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+    </form>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</div>

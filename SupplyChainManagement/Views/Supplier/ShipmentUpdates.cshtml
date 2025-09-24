@@ -1,0 +1,134 @@
+@model IEnumerable<SupplyChainManagement.Models.Shipment>
+@using SupplyChainManagement.Models.Enums
+
+@{
+    ViewData["Title"] = "Shipment Updates";
+}
+
+<div class="container py-4">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="display-6"><i class="fas fa-truck me-2"></i>Shipment Updates</h1>
+        <span class="badge bg-info fs-6">@Model.Count() Shipments</span>
+    </div>
+
+    <!-- Alerts -->
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- No Shipments -->
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            <i class="fas fa-info-circle me-2"></i>No shipments to update yet.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Shipment ID</th>
+                        <th>Order ID</th>
+                        <th>Status</th>
+                        <th>Created</th>
+                        <th>Tracking Number</th>
+                        <th>Expected Delivery</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var shipment in Model)
+                    {
+                        <tr>
+                            <td><strong>#@shipment.Id</strong></td>
+                            <td>
+                                <a href="@Url.Action("Details", "Orders", new { id = shipment.OrderId })" class="text-decoration-none">
+                                    #@shipment.OrderId
+                                </a>
+                            </td>
+                            <td>
+                                <span class="badge @(shipment.Status switch
+                                      {
+                                          ShipmentStatus.Pending => "bg-warning",
+                                          ShipmentStatus.InTransit => "bg-info",
+                                          ShipmentStatus.Delivered => "bg-success",
+                                          ShipmentStatus.Delayed => "bg-danger",
+                                          _ => "bg-secondary"
+                                      })">
+                            @shipment.Status
+                        </span>
+                    </td>
+                    <td>@shipment.CreatedAt.ToString("MMM dd, yyyy")</td>
+                    <td>@(string.IsNullOrEmpty(shipment.TrackingNumber) ? "<span class='text-muted'>Not set</span>" : $"<code>{shipment.TrackingNumber}</code>")</td>
+                    <td>@(shipment.DeliveredAt.HasValue? shipment.DeliveredAt.Value.ToString("MMM dd, yyyy") : "<span class='text-muted'>Not set</span>")</td>
+                    <td>
+                        <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#updateModal@(shipment.Id)">
+                            <i class="fas fa-edit me-1"></i> Update
+                        </button>
+                    </td>
+                </tr>
+                                }
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Update Modals -->
+        @foreach (var shipment in Model)
+        {
+            <div class="modal fade" id="updateModal@(shipment.Id)" tabindex="-1" aria-labelledby="updateModalLabel@(shipment.Id)" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <form asp-action="UpdateShipment" method="post">
+                            <input type="hidden" name="id" value="@shipment.Id" />
+                            <div class="modal-header bg-primary text-white">
+                                <h5 class="modal-title" id="updateModalLabel@(shipment.Id)">Update Shipment #@shipment.Id</h5>
+                                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="mb-3">
+                                    <label for="trackingNumber@(shipment.Id)" class="form-label">Tracking Number</label>
+                                    <input type="text" class="form-control" id="trackingNumber@(shipment.Id)" name="trackingNumber"
+                                           value="@shipment.TrackingNumber" placeholder="Enter tracking number" />
+                                </div>
+                                <div class="mb-3">
+                                    <label for="expectedDelivery@(shipment.Id)" class="form-label">Expected Delivery Date</label>
+                                    <input type="datetime-local" class="form-control" id="expectedDelivery@(shipment.Id)" name="expectedDelivery"
+                                           value="@(shipment.DeliveredAt?.ToString("yyyy-MM-ddTHH:mm"))" />
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-save me-1"></i> Update Shipment
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+
+    <!-- Footer -->
+    <div class="mt-4">
+        <a asp-action="OrdersReceived" class="btn btn-outline-secondary">
+            <i class="fas fa-arrow-left me-1"></i> Back to Orders
+        </a>
+    </div>
+
+</div>

@@ -1,0 +1,125 @@
+@model IEnumerable<SupplyChainManagement.Models.Product>
+
+@{
+    ViewData["Title"] = "Product Catalog";
+}
+
+<div class="container py-4">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="display-6"><i class="fas fa-boxes me-2"></i>Product Catalog</h1>
+        <a asp-action="CreateProduct" class="btn btn-primary">
+            <i class="fas fa-plus me-1"></i> Add New Product
+        </a>
+    </div>
+
+    <!-- Alerts -->
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- No Products -->
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            <i class="fas fa-info-circle me-2"></i>No products in your catalog yet.
+            <a asp-action="CreateProduct" class="btn btn-primary btn-sm ms-2">Add Your First Product</a>
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var product in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <strong>@product.Name</strong>
+                            <span class="badge @(product.IsActive ? "bg-success" : "bg-secondary")">
+                                @(product.IsActive ? "Active" : "Inactive")
+                            </span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            @if (!string.IsNullOrEmpty(product.Description))
+                            {
+                                <p class="card-text mb-2 text-muted">@product.Description</p>
+                            }
+                            <div class="mt-auto">
+                                <h5 class="text-primary fw-bold">@product.Price.ToString("C")</h5>
+                                <p class="mb-1"><strong>Stock:</strong> @product.StockQuantity @product.UnitOfMeasure</p>
+                                @if (!string.IsNullOrEmpty(product.SKU))
+                                {
+                                    <p class="mb-0"><small class="text-muted">SKU: @product.SKU</small></p>
+                                }
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <div class="btn-group w-100" role="group">
+                                <a asp-action="EditProduct" asp-route-id="@product.Id" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-edit me-1"></i> Edit
+                                </a>
+                                <a href="@Url.Action("Details", "Products", new { id = product.Id })" class="btn btn-outline-info btn-sm">
+                                    <i class="fas fa-eye me-1"></i> View
+                                </a>
+                                <button type="button" class="btn btn-outline-danger btn-sm" data-bs-toggle="modal" data-bs-target="#deleteModal-@product.Id">
+                                    <i class="fas fa-trash me-1"></i> Delete
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <!-- Delete Confirmation Modals -->
+        @foreach (var product in Model)
+        {
+            <div class="modal fade" id="deleteModal-@product.Id" tabindex="-1" aria-labelledby="deleteModalLabel-@product.Id" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header bg-danger text-white">
+                            <h5 class="modal-title" id="deleteModalLabel-@product.Id">Delete Product</h5>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Are you sure you want to delete the product <strong>@product.Name</strong>?</p>
+                            <div class="alert alert-warning mb-0">
+                                <i class="fas fa-exclamation-triangle me-1"></i>
+                                This action cannot be undone. The product will be permanently removed from your catalog.
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                            <form asp-action="DeleteProduct" method="post" class="d-inline">
+                                <input type="hidden" name="id" value="@product.Id" />
+                                <button type="submit" class="btn btn-danger">
+                                    <i class="fas fa-trash me-1"></i> Delete Product
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+
+    <!-- Footer -->
+    <div class="mt-4">
+        <a asp-action="OrdersReceived" class="btn btn-outline-secondary">
+            <i class="fas fa-arrow-left me-1"></i> Back to Orders
+        </a>
+    </div>
+
+</div>

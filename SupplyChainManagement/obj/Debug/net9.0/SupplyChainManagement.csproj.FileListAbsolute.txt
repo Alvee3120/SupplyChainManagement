@@ -1,0 +1,899 @@
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/appsettings.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement.staticwebassets.runtime.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement.staticwebassets.endpoints.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement.deps.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement.runtimeconfig.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/SupplyChainManagement.pdb
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Azure.Core.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Azure.Identity.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Humanizer.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.AspNetCore.Identity.UI.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Build.Locator.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Data.SqlClient.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.FileProviders.Embedded.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Identity.Core.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Identity.Stores.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Identity.Client.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.SqlServer.Server.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Microsoft.Win32.SystemEvents.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/Mono.TextTemplating.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.ClientModel.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.CodeDom.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Composition.AttributedModel.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Composition.Convention.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Composition.Hosting.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Composition.Runtime.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Composition.TypedParts.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Configuration.ConfigurationManager.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Drawing.Common.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Memory.Data.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Runtime.Caching.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Security.Cryptography.ProtectedData.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Security.Permissions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/System.Windows.Extensions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.csproj.AssemblyReference.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.AssemblyInfoInputs.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.AssemblyInfo.cs
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.csproj.CoreCompileInputs.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.MvcApplicationPartsAssemblyInfo.cs
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.MvcApplicationPartsAssemblyInfo.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.RazorAssemblyInfo.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.RazorAssemblyInfo.cs
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/scopedcss/bundle/SupplyChainManagement.styles.css
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/scopedcss/projectbundle/SupplyChainManagement.bundle.scp.css
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ofa40bqe71-b9sayid5wm.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/j9swiz3yzq-90yqlj465b.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/vltxs1u3vm-xtxxf3hu2r.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/14ipv7q33s-bqjiyaj88i.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/rh65p086id-c2jlpeoesf.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/eb27mqwgz2-erw9l3u2r3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/9glsckmvxo-aexeepp0ev.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/hh8ihyobdx-d7shbmvgxk.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/bww8ud00yd-ausgxo2sd3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/edcrak57d7-k8d9w2qqmf.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/sf8kf2lula-cosvhxvwiu.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/3tzsqhslk9-ub07r2b239.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/oxk5o6czdw-fvhpjtyr6v.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/k8b25g0zwc-b7pk76d08c.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/8axix7wldr-fsbi9cje9m.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/d5z9sfpxbi-rzd6atqjts.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/u8428c4e9i-ee0r1s7dh0.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/tg53r17ghy-dxx9fxp4il.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/nlrl0f3xs3-jd9uben2k1.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/1fc4q00scq-khv3u5hwcm.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/8xykfy6qmd-r4e9w2rdcm.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/vsrbd71spn-lcd1t2u6c8.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/cynp17w084-c2oey78nd0.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/7o8oyvng68-tdbxkamptv.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/h9vwtoirpy-j5mq2jizvt.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/o5k23vqhrk-06098lyss8.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/iznc766avz-nvvlpmu67g.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ns4583i71s-s35ty4nyc5.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/47012z8l2l-pj5nd1wqec.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/4vzefxwp2m-46ein0sx1k.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/bh4v3mdph9-v0zj4ognzu.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/l186vlgaag-37tfw0ft22.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/rsc7qacj1u-hrwsygsryq.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/z408qb6q7a-pk9g2wxc8p.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/qfr28sqcy1-ft3s53vfgj.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/0k1i85ntyh-6cfz1n2cew.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/xa379ftczi-6pdc2jztkx.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/lr5hmrr0j7-493y06b0oq.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ivy2s9gwh5-iovd86k7lj.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/higufxz8op-vr1egmr9el.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/s3tglgz8hr-kbrnm935zg.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/vw9sls9bhj-jj8uyg4cgr.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ym8tkpcl2i-y7v9cxd14o.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/zzna4nrm5w-notf2xhcfb.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/igscs4x0yk-h1s4sie4z3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/zap00c0tb5-63fj8s7r0e.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/pogzkicjpz-0j3bgjxly4.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/j3hwsq15kh-47otxtyo56.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/q3naettu8c-4v8eqarkd7.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ldxy2n3w6q-356vix0kms.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ypthv7q62w-83jwlth58m.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/t6e3b82hrf-mrlpezrjn3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/uocis9wxbx-lzl9nlhx6b.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/2tikzqlmtu-ag7o75518u.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/9muusbdg0a-x0q3zqp4vz.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/tpsq5dibur-0i3buxo5is.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/t0qo7o574p-o1o13a6vjx.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/b9lhb08218-ttgo8qnofa.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/a3ygkwa5zy-2z0ns9nrw6.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/nezrqnk58p-muycvpuwrr.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/v0zgfp0y55-87fc7y1x7t.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/yfc7ypekbg-mlv21k5csn.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/pv6no2in9w-b9sayid5wm.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/n81phsr241-61n19gt1b8.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/lmv3v5jc73-xtxxf3hu2r.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/61su1p0mnx-bqjiyaj88i.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/bxlirwg9te-c2jlpeoesf.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/79siw6ykig-erw9l3u2r3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/zm5o3r2dy9-aexeepp0ev.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/8rmooge713-d7shbmvgxk.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/in3zgbbl2m-ausgxo2sd3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/zis6ipp4ti-k8d9w2qqmf.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/flzkw4r2yd-cosvhxvwiu.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/upmqbz3wyy-ub07r2b239.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/nwa7yup7ko-fvhpjtyr6v.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/xj6lprgqtl-b7pk76d08c.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/pnsibd8lu6-fsbi9cje9m.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/p4cp689ecv-rzd6atqjts.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/09wtoldmw8-ee0r1s7dh0.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/hq2zy5f35l-dxx9fxp4il.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/cmpy37qar2-jd9uben2k1.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ventieurcv-khv3u5hwcm.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/gtasw17cn9-r4e9w2rdcm.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/413qws7chx-lcd1t2u6c8.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ramyplocjn-c2oey78nd0.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/8qzyxzo1s2-tdbxkamptv.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/pd6xv8zzbl-j5mq2jizvt.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ezmu3v4yau-06098lyss8.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/4t732pxcr1-nvvlpmu67g.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/zaq0hz2uot-s35ty4nyc5.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/n5ansz0c61-pj5nd1wqec.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/94eaimjpd1-46ein0sx1k.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/00vmesv5z4-v0zj4ognzu.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/m10heg3nn2-37tfw0ft22.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/22dimj0xte-hrwsygsryq.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/4ocnozjf0d-pk9g2wxc8p.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/awzme9wczt-ft3s53vfgj.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/3zg0xrov98-6cfz1n2cew.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/qt286n4t7q-6pdc2jztkx.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/77n2ygq6pk-493y06b0oq.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ungpj5f4o4-iovd86k7lj.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/wcqvxckwit-vr1egmr9el.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/a1sttgghxn-kbrnm935zg.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/rj1dz37h2a-jj8uyg4cgr.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/0ounwu0p77-y7v9cxd14o.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/l3f3zuez3a-notf2xhcfb.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/rc6i7yixb5-h1s4sie4z3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/scbgrrvh7b-63fj8s7r0e.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/u2t8paqwfa-0j3bgjxly4.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/raokn2hm19-47otxtyo56.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/u7uvpntifo-4v8eqarkd7.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/lns0nlld92-356vix0kms.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/ortbd904fw-83jwlth58m.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/cgq1u2na1s-mrlpezrjn3.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/zrvva1ill2-lzl9nlhx6b.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/4bzbzci5ta-ag7o75518u.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/068e5n2wn9-x0q3zqp4vz.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/wihbbgjl5u-0i3buxo5is.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/pxyl6y8td5-o1o13a6vjx.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/f6mudfakwd-ttgo8qnofa.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/9zv0wlud5h-2z0ns9nrw6.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/msd88myy34-muycvpuwrr.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/w4baqc81oo-87fc7y1x7t.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/82mfptoxqo-mlv21k5csn.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/staticwebassets.build.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/staticwebassets.development.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyCh.A367BDE3.Up2Date
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/refint/SupplyChainManagement.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.pdb
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/SupplyChainManagement.genruntimeconfig.cache
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/ref/SupplyChainManagement.dll
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/4ycavh70rk-8uc0n66o9w.gz
+/Users/abusufian/Documents/csharp/SCM Project/SupplyChainManagement/obj/Debug/net9.0/compressed/fpkqtpucvg-8uc0n66o9w.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\appsettings.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.staticwebassets.runtime.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.staticwebassets.endpoints.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.exe
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.deps.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.runtimeconfig.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.pdb
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Azure.Core.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Azure.Identity.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Humanizer.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.ClientModel.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.CodeDom.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.csproj.AssemblyReference.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.AssemblyInfoInputs.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.AssemblyInfo.cs
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.csproj.CoreCompileInputs.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.MvcApplicationPartsAssemblyInfo.cs
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.RazorAssemblyInfo.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.RazorAssemblyInfo.cs
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\scopedcss\bundle\SupplyChainManagement.styles.css
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\scopedcss\projectbundle\SupplyChainManagement.bundle.scp.css
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pv6no2in9w-b9sayid5wm.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\n81phsr241-61n19gt1b8.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\lmv3v5jc73-xtxxf3hu2r.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\61su1p0mnx-bqjiyaj88i.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\bxlirwg9te-c2jlpeoesf.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\79siw6ykig-erw9l3u2r3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zm5o3r2dy9-aexeepp0ev.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8rmooge713-d7shbmvgxk.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\in3zgbbl2m-ausgxo2sd3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zis6ipp4ti-k8d9w2qqmf.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\flzkw4r2yd-cosvhxvwiu.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\upmqbz3wyy-ub07r2b239.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\nwa7yup7ko-fvhpjtyr6v.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\xj6lprgqtl-b7pk76d08c.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pnsibd8lu6-fsbi9cje9m.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\p4cp689ecv-rzd6atqjts.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\09wtoldmw8-ee0r1s7dh0.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\hq2zy5f35l-dxx9fxp4il.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\cmpy37qar2-jd9uben2k1.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ventieurcv-khv3u5hwcm.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\gtasw17cn9-r4e9w2rdcm.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\413qws7chx-lcd1t2u6c8.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ramyplocjn-c2oey78nd0.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8qzyxzo1s2-tdbxkamptv.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pd6xv8zzbl-j5mq2jizvt.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ezmu3v4yau-06098lyss8.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4t732pxcr1-nvvlpmu67g.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zaq0hz2uot-s35ty4nyc5.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\n5ansz0c61-pj5nd1wqec.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\94eaimjpd1-46ein0sx1k.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\00vmesv5z4-v0zj4ognzu.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\m10heg3nn2-37tfw0ft22.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\22dimj0xte-hrwsygsryq.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4ocnozjf0d-pk9g2wxc8p.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\awzme9wczt-ft3s53vfgj.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\3zg0xrov98-6cfz1n2cew.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\qt286n4t7q-6pdc2jztkx.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\77n2ygq6pk-493y06b0oq.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ungpj5f4o4-iovd86k7lj.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\wcqvxckwit-vr1egmr9el.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\a1sttgghxn-kbrnm935zg.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rj1dz37h2a-jj8uyg4cgr.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\0ounwu0p77-y7v9cxd14o.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\l3f3zuez3a-notf2xhcfb.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rc6i7yixb5-h1s4sie4z3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\scbgrrvh7b-63fj8s7r0e.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\u2t8paqwfa-0j3bgjxly4.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\raokn2hm19-47otxtyo56.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\u7uvpntifo-4v8eqarkd7.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\lns0nlld92-356vix0kms.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ortbd904fw-83jwlth58m.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\cgq1u2na1s-mrlpezrjn3.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zrvva1ill2-lzl9nlhx6b.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4bzbzci5ta-ag7o75518u.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\068e5n2wn9-x0q3zqp4vz.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\wihbbgjl5u-0i3buxo5is.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pxyl6y8td5-o1o13a6vjx.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\f6mudfakwd-ttgo8qnofa.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\9zv0wlud5h-2z0ns9nrw6.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\msd88myy34-muycvpuwrr.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\w4baqc81oo-87fc7y1x7t.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\82mfptoxqo-mlv21k5csn.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4ycavh70rk-eg9xsmgjn9.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\fpkqtpucvg-eg9xsmgjn9.gz
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.build.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.development.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyCh.A367BDE3.Up2Date
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\refint\SupplyChainManagement.dll
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.pdb
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.genruntimeconfig.cache
+D:\Final\SCM Project_final Editing\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\ref\SupplyChainManagement.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\appsettings.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.staticwebassets.endpoints.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.staticwebassets.runtime.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.exe
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.deps.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.runtimeconfig.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\SupplyChainManagement.pdb
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Azure.Core.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Azure.Identity.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Humanizer.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.ClientModel.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.CodeDom.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.csproj.AssemblyReference.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.AssemblyInfoInputs.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.AssemblyInfo.cs
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.csproj.CoreCompileInputs.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.MvcApplicationPartsAssemblyInfo.cs
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.RazorAssemblyInfo.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.RazorAssemblyInfo.cs
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\scopedcss\bundle\SupplyChainManagement.styles.css
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\scopedcss\projectbundle\SupplyChainManagement.bundle.scp.css
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pv6no2in9w-b9sayid5wm.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\n81phsr241-61n19gt1b8.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\lmv3v5jc73-xtxxf3hu2r.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\61su1p0mnx-bqjiyaj88i.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\bxlirwg9te-c2jlpeoesf.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\79siw6ykig-erw9l3u2r3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zm5o3r2dy9-aexeepp0ev.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8rmooge713-d7shbmvgxk.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\in3zgbbl2m-ausgxo2sd3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zis6ipp4ti-k8d9w2qqmf.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\flzkw4r2yd-cosvhxvwiu.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\upmqbz3wyy-ub07r2b239.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\nwa7yup7ko-fvhpjtyr6v.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\xj6lprgqtl-b7pk76d08c.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pnsibd8lu6-fsbi9cje9m.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\p4cp689ecv-rzd6atqjts.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\09wtoldmw8-ee0r1s7dh0.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\hq2zy5f35l-dxx9fxp4il.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\cmpy37qar2-jd9uben2k1.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ventieurcv-khv3u5hwcm.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\gtasw17cn9-r4e9w2rdcm.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\413qws7chx-lcd1t2u6c8.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ramyplocjn-c2oey78nd0.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\8qzyxzo1s2-tdbxkamptv.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pd6xv8zzbl-j5mq2jizvt.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ezmu3v4yau-06098lyss8.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4t732pxcr1-nvvlpmu67g.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zaq0hz2uot-s35ty4nyc5.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\n5ansz0c61-pj5nd1wqec.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\94eaimjpd1-46ein0sx1k.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\00vmesv5z4-v0zj4ognzu.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\m10heg3nn2-37tfw0ft22.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\22dimj0xte-hrwsygsryq.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4ocnozjf0d-pk9g2wxc8p.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\awzme9wczt-ft3s53vfgj.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\3zg0xrov98-6cfz1n2cew.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\qt286n4t7q-6pdc2jztkx.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\77n2ygq6pk-493y06b0oq.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ungpj5f4o4-iovd86k7lj.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\wcqvxckwit-vr1egmr9el.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\a1sttgghxn-kbrnm935zg.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rj1dz37h2a-jj8uyg4cgr.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\0ounwu0p77-y7v9cxd14o.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\l3f3zuez3a-notf2xhcfb.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\rc6i7yixb5-h1s4sie4z3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\scbgrrvh7b-63fj8s7r0e.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\u2t8paqwfa-0j3bgjxly4.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\raokn2hm19-47otxtyo56.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\u7uvpntifo-4v8eqarkd7.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\lns0nlld92-356vix0kms.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\ortbd904fw-83jwlth58m.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\cgq1u2na1s-mrlpezrjn3.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\zrvva1ill2-lzl9nlhx6b.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4bzbzci5ta-ag7o75518u.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\068e5n2wn9-x0q3zqp4vz.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\wihbbgjl5u-0i3buxo5is.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\pxyl6y8td5-o1o13a6vjx.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\f6mudfakwd-ttgo8qnofa.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\9zv0wlud5h-2z0ns9nrw6.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\msd88myy34-muycvpuwrr.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\w4baqc81oo-87fc7y1x7t.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\82mfptoxqo-mlv21k5csn.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\4ycavh70rk-eg9xsmgjn9.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\compressed\fpkqtpucvg-eg9xsmgjn9.gz
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.build.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.development.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyCh.A367BDE3.Up2Date
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\refint\SupplyChainManagement.dll
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.pdb
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\SupplyChainManagement.genruntimeconfig.cache
+D:\Final\SCM Project_AlveeFinal\SCM Project_final\SupplyChainManagement\obj\Debug\net9.0\ref\SupplyChainManagement.dll

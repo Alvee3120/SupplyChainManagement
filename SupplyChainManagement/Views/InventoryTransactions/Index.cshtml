@@ -1,0 +1,136 @@
+@model IEnumerable<SupplyChainManagement.Models.InventoryTransaction>
+@using SupplyChainManagement.Models
+@using SupplyChainManagement.Models.Enums
+@{
+    ViewData["Title"] = "Inventory Transactions";
+    var whId = ViewData["WarehouseId"] as int?;
+    var prodId = ViewData["ProductId"] as int?;
+    var from = ViewData["From"] as string;
+    var to = ViewData["To"] as string;
+    var type = ViewData["Type"] as InventoryTransactionType?;
+}
+
+<style>
+    body {
+        background: #f5f7fb;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .filter-card {
+        background: #ffffff;
+        padding: 1rem 1.5rem;
+        border-radius: 1rem;
+        margin-bottom: 1.5rem;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    table.transactions-table {
+        background: #ffffff;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+        table.transactions-table th {
+            background: #0ea5e9;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        table.transactions-table td {
+            vertical-align: middle;
+        }
+
+    .badge-Inbound {
+        background: #d1fae5;
+        color: #065f46;
+    }
+
+    .badge-Outbound {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+    .badge-Adjustment {
+        background: #fef9c3;
+        color: #78350f;
+    }
+
+    .btn-details {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+</style>
+
+<h1>Inventory Transactions</h1>
+
+<div class="filter-card">
+    <form method="get" class="row g-2">
+        <div class="col-md-2">
+            <label class="form-label">Warehouse ID</label>
+            <input class="form-control" type="number" name="warehouseId" value="@whId" />
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Product ID</label>
+            <input class="form-control" type="number" name="productId" value="@prodId" />
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">From</label>
+            <input class="form-control" type="date" name="from" value="@from" />
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">To</label>
+            <input class="form-control" type="date" name="to" value="@to" />
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Type</label>
+            <select class="form-select" name="type">
+                <option value="">All</option>
+                @foreach (var t in Enum.GetValues(typeof(InventoryTransactionType)).Cast<InventoryTransactionType>())
+                {
+                    <option value="@t" selected="@(type.HasValue && type.Value == t ? "selected" : null)">@t</option>
+                }
+            </select>
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-primary w-100" type="submit">Filter</button>
+        </div>
+    </form>
+</div>
+
+<table class="table table-striped transactions-table align-middle">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Created</th>
+            <th>Type</th>
+            <th>Warehouse</th>
+            <th>Product</th>
+            <th class="text-end">Qty</th>
+            <th>Reference</th>
+            <th>By</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var t in Model)
+        {
+            var badgeClass = t.Type.ToString();
+            <tr>
+                <td>@t.Id</td>
+                <td>@t.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm")</td>
+                <td>
+                    <span class="badge badge-@badgeClass">@t.Type</span>
+                </td>
+                <td>@t.WarehouseId</td>
+                <td>@t.Product?.Name (@t.ProductId)</td>
+                <td class="text-end">@t.Quantity</td>
+                <td>@t.ReferenceType #@t.ReferenceId</td>
+                <td>@t.PerformedByUser?.UserName</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-info btn-details" asp-action="Details" asp-route-id="@t.Id">Details</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

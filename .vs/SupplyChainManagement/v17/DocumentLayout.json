@@ -1,0 +1,823 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\home\\supplierdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\home\\supplierdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\home\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\home\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\suppliers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\suppliers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\suppliers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\suppliers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\suppliers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\suppliers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\suppliers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\suppliers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\suppliers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\suppliers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\shipmentupdates.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\shipmentupdates.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\productcatalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\productcatalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\ordersreceived.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\ordersreceived.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\invoicespayments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\invoicespayments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\supplier\\confirmorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\supplier\\confirmorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shipments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shipments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shipments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shipments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shipments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shipments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shipments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shipments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shipments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shipments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shared\\_toast.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shared\\_toast.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\orders\\edititems.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\orders\\edititems.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventorytransactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventorytransactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventorytransactions\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventorytransactions\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\inventories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\inventories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|d:\\final\\scm project_alveefinal\\scm project_final\\supplychainmanagement\\migrations\\20250913053352_iniital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC8751F-4EFC-4AF1-9116-86BA6DA44D17}|SupplyChainManagement\\SupplyChainManagement.csproj|solutionrelative:supplychainmanagement\\migrations\\20250913053352_iniital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Suppliers\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Suppliers\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:49:10.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Suppliers\\Edit.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Edit.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Suppliers\\Edit.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:48:50.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Details.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Suppliers\\Details.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Details.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Suppliers\\Details.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:48:29.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Suppliers\\Delete.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Delete.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Suppliers\\Delete.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:48:11.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Create.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Suppliers\\Create.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Suppliers\\Create.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Suppliers\\Create.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:47:48.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShipmentUpdates.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\ShipmentUpdates.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\ShipmentUpdates.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\ShipmentUpdates.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\ShipmentUpdates.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAmwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:46:57.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductCatalog.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\ProductCatalog.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\ProductCatalog.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\ProductCatalog.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\ProductCatalog.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAmwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:46:29.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Program.cs",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Program.cs",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Program.cs",
+              "RelativeToolTip": "SupplyChainManagement\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAawEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:32:49.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Home\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Home\\AdminDashboard.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Home\\AdminDashboard.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Home\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAmwNwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:49:37.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SupplierDashboard.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Home\\SupplierDashboard.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Home\\SupplierDashboard.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Home\\SupplierDashboard.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Home\\SupplierDashboard.cshtml",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAmwOcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:07:17.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Users\\Create.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAowJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:49:35.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:50:29.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAowFMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:50:46.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Users\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAmwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:51:50.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:52:04.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAmwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:52:19.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrdersReceived.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\OrdersReceived.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\OrdersReceived.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\OrdersReceived.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\OrdersReceived.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAmwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:46:04.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InvoicesPayments.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\InvoicesPayments.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\InvoicesPayments.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\InvoicesPayments.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\InvoicesPayments.cshtml",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAmwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:45:31.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\EditProduct.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\EditProduct.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\EditProduct.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAmwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:45:03.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\CreateProduct.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\CreateProduct.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\CreateProduct.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAmwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:44:03.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConfirmOrders.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\ConfirmOrders.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Supplier\\ConfirmOrders.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Supplier\\ConfirmOrders.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Supplier\\ConfirmOrders.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAmwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:43:40.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shipments\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shipments\\Index.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:43:19.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shipments\\Edit.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Edit.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shipments\\Edit.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAmwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:42:57.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Details.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shipments\\Details.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Details.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shipments\\Details.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:42:29.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shipments\\Delete.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Delete.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shipments\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:42:06.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Create.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shipments\\Create.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shipments\\Create.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shipments\\Create.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:41:43.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_Toast.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shared\\_Toast.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shared\\_Toast.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shared\\_Toast.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shared\\_Toast.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:34:12.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAmwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:31:56.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:31:08.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:30:44.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:30:18.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:29:23.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:27:13.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAmwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:26:01.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EditItems.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\EditItems.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Orders\\EditItems.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\EditItems.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Orders\\EditItems.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAmwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:25:34.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Orders\\Details.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAALYAAAAAAAAAAAAmwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:24:58.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:24:17.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:39:24.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\InventoryTransactions\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\InventoryTransactions\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\InventoryTransactions\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\InventoryTransactions\\Index.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAmwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:23:38.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\InventoryTransactions\\Details.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\InventoryTransactions\\Details.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\InventoryTransactions\\Details.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\InventoryTransactions\\Details.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAmwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:23:11.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Inventories\\Edit.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Edit.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Inventories\\Edit.cshtml",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:16:35.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Details.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Inventories\\Details.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Details.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Inventories\\Details.cshtml",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAmwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:16:00.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Inventories\\Delete.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Delete.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Inventories\\Delete.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:15:11.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Create.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Inventories\\Create.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Create.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Inventories\\Create.cshtml",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAmwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:13:37.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Inventories\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Inventories\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Inventories\\Index.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAmwJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:17:43.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAowPgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:41:36.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAmwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:39:56.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "SupplyChainManagement\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAmwPcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:37:30.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250913053352_Iniital.cs",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Migrations\\20250913053352_Iniital.cs",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\Migrations\\20250913053352_Iniital.cs",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\Migrations\\20250913053352_Iniital.cs",
+              "RelativeToolTip": "SupplyChainManagement\\Migrations\\20250913053352_Iniital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:33:52.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "SupplyChainManagement\\appsettings.json",
+              "ToolTip": "D:\\Final\\SCM Project_AlveeFinal\\SCM Project_final\\SupplyChainManagement\\appsettings.json",
+              "RelativeToolTip": "SupplyChainManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T05:32:39.884Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

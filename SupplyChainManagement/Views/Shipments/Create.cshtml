@@ -1,0 +1,57 @@
+@model SupplyChainManagement.Models.Shipment
+@using SupplyChainManagement.Models.Enums
+@{
+    ViewData["Title"] = "Create Shipment";
+}
+
+<h1>Create Shipment</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <!-- Order Selection -->
+            <div class="mb-3">
+                <label asp-for="OrderId" class="form-label">Order</label>
+                <select asp-for="OrderId" class="form-select" asp-items="ViewBag.OrderId">
+                    <option value="">-- Select Order --</option>
+                </select>
+                <span asp-validation-for="OrderId" class="text-danger"></span>
+            </div>
+
+            <!-- Courier Name -->
+            <div class="mb-3">
+                <label asp-for="Courier" class="form-label">Courier</label>
+                <input asp-for="Courier" class="form-control" placeholder="Enter courier name" />
+                <span asp-validation-for="Courier" class="text-danger"></span>
+            </div>
+
+            <!-- Tracking Number -->
+            <div class="mb-3">
+                <label asp-for="TrackingNumber" class="form-label">Tracking Number</label>
+                <input asp-for="TrackingNumber" class="form-control" placeholder="Enter tracking number" />
+                <span asp-validation-for="TrackingNumber" class="text-danger"></span>
+            </div>
+
+            <!-- Shipment Status -->
+            <div class="mb-3">
+                <label asp-for="Status" class="form-label">Status</label>
+                <select asp-for="Status" class="form-select" asp-items="Html.GetEnumSelectList<ShipmentStatus>()">
+                    <option value="">-- Select Status --</option>
+                </select>
+                <span asp-validation-for="Status" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Save</button>
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

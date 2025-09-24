@@ -1,0 +1,115 @@
+@model SupplyChainManagement.Models.Order
+@{
+    ViewData["Title"] = "Create Order";
+}
+
+<style>
+    .order-bg {
+        background: #f5f7fb;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 2rem 1rem;
+    }
+
+    .order-card {
+        background: #fff;
+        border-radius: 1rem;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        padding: 2rem;
+        width: 100%;
+        max-width: 700px;
+    }
+
+        .order-card legend {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #0d6efd;
+        }
+
+    .btn-group-bottom {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 1rem;
+    }
+
+    .form-label {
+        font-weight: 500;
+    }
+</style>
+
+<div class="order-bg">
+    <div class="order-card">
+        <h2 class="mb-4">Create New Order</h2>
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label class="form-label">Supplier</label>
+                <select asp-for="SupplierId" id="SupplierId" class="form-select" asp-items="ViewBag.SupplierId">
+                    <option value="">-- Optional --</option>
+                </select>
+            </div>
+
+            <fieldset class="border rounded p-3 mb-3">
+                <legend class="float-none w-auto">Add Initial Item (Optional)</legend>
+                <div class="row g-3">
+                    <div class="col-md-7">
+                        <label class="form-label">Product</label>
+                        <select name="productId" id="ProductId" class="form-select" asp-items="ViewBag.ProductId">
+                            <option value="">-- Select Product --</option>
+                        </select>
+                    </div>
+                    <div class="col-md-5">
+                        <label class="form-label">Quantity</label>
+                        <input name="quantity" class="form-control" type="number" value="1" min="1" />
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="btn-group-bottom">
+                <button type="submit" class="btn btn-primary flex-fill">Create Order</button>
+                <a asp-action="Index" class="btn btn-secondary flex-fill">Back to Orders</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        (function(){
+          const supplierSelect = document.getElementById('SupplierId');
+          const productSelect = document.getElementById('ProductId');
+
+          async function loadProducts(supplierId){
+            if (!productSelect) return;
+            productSelect.innerHTML = '<option>Loading...</option>';
+            if (!supplierId){
+                productSelect.innerHTML = '<option value="">-- Select Product --</option>';
+                return;
+            }
+            try {
+              const res = await fetch(`/Orders/ProductsBySupplier?supplierId=${supplierId}`);
+              if (!res.ok) return;
+              const items = await res.json();
+              productSelect.innerHTML = '';
+              const frag = document.createDocumentFragment();
+              items.forEach(p => {
+                const opt = document.createElement('option');
+                opt.value = p.id;
+                opt.textContent = p.name;
+                frag.appendChild(opt);
+              });
+              productSelect.appendChild(frag);
+            } catch (e) {
+                productSelect.innerHTML = '<option value="">-- Select Product --</option>';
+            }
+          }
+
+          supplierSelect?.addEventListener('change', e => loadProducts(e.target.value));
+          if (supplierSelect && supplierSelect.value) { loadProducts(supplierSelect.value); }
+        })();
+    </script>
+}
